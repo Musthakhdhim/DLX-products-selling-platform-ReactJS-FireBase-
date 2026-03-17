@@ -1,0 +1,32 @@
+.auth-form textarea{
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  resize: none;
+}
+
+.auth-form textarea:focus{
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 4px rgba(102,126,234,0.5);
+}
+
+.close-btn{
+  position:absolute;
+  top:15px;
+  right:20px;
+  border:none;
+  background:none;
+  font-size:20px;
+  cursor:pointer;
+  color:#555;
+}
+
+.close-btn:hover{
+  color:red;
+}
+
+.modal-content{
+  position:relative;
+}

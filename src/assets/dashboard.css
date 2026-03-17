@@ -1,0 +1,35 @@
+.dashboard{
+  padding:40px;
+  background:#f7f7f7;
+  min-height:100vh;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.dashboard-title{
+  margin-bottom:30px;
+  font-size:28px;
+  font-weight:700;
+  color:#333;
+}
+
+/* Product Grid */
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+  gap:25px;
+}
+
+.search-bar{
+  width: 350px;
+  padding: 12px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-bar:focus{
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102,126,234,0.4);
+}

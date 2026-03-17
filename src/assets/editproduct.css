@@ -1,0 +1,13 @@
+.image-preview{
+  display:flex;
+  justify-content:center;
+}
+
+.image-preview img{
+  width:160px;
+  height:160px;
+  object-fit:contain;
+  border-radius:8px;
+  border:1px solid #ddd;
+  padding:5px;
+}
